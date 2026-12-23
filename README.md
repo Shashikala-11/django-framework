@@ -91,4 +91,4 @@ Each folder represents a topic or learning module, keeping implementations organ
 
 **Shashikala Gupta**
 
-[GitHub](https://github.com/Shashikala-11) | [LinkedIn](https://www.linkedin.com/in/shashikalagupta/)
+[GitHub](https://github.com/Shashikala-11) | [LinkedIn](https://www.linkedin.com/in/shashikala-gupta/)
