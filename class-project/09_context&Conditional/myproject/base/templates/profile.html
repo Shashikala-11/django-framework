@@ -1,0 +1,25 @@
+{% extends 'main.html' %}
+
+{% block jadoo %}
+
+
+<h3>Profile Page</h3>
+{{ profile }}
+
+{% if profile.age > 18 %}
+    <h2>Eligible to vote </h2>
+
+{% elif profile.age == 18 %}
+    <h2>Perfect Age to vote </h2>
+
+{% else %}
+    <h2>Not eligible to vote </h2>
+
+{% endif %}
+
+{% for i in profile.items %}
+ <p>{{i}}</p>
+{% endfor %}
+
+
+{% endblock %}
